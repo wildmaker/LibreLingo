@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/[sourceLanguageCode]/courses/[targetLanguageCode]/page": "app/[sourceLanguageCode]/courses/[targetLanguageCode]/page.js"
+}

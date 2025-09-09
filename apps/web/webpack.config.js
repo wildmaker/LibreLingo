@@ -53,7 +53,7 @@ module.exports = {
               loader: "sass-loader",
               options: {
                 sourceMap: true,
-                // options...
+                implementation: require("sass"),
               },
             },
           ],
